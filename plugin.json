@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aisles-mens-clothing",
+  "version": "1.0.5",
+  "description": "Aisles Men's Clothing: men's clothing in stock and prices across stores, through the site's MCP server (https://aislesinventory-mens-clothing.com/mcp) and the aisles-mens-clothing CLI. Read-only, no key.",
+  "author": {
+    "name": "Aisles Inc.",
+    "url": "https://aislesinventory-mens-clothing.com"
+  },
+  "homepage": "https://aislesinventory-mens-clothing.com/developers",
+  "repository": "https://github.com/aislesinventory/aislesinventory-mens-clothing",
+  "license": "MIT",
+  "keywords": [
+    "aisles-mens-clothing",
+    "aisles",
+    "in-stock",
+    "shopping",
+    "mcp"
+  ]
+}

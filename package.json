@@ -1,0 +1,40 @@
+{
+  "name": "aisles-mens-clothing",
+  "version": "1.0.5",
+  "description": "Aisles Men's Clothing CLI and JavaScript client: men's clothing in stock and prices across stores, from aislesinventory-mens-clothing.com. Read-only, no key.",
+  "homepage": "https://aislesinventory-mens-clothing.com/developers",
+  "license": "MIT",
+  "author": "Aisles Men's Clothing (https://aislesinventory-mens-clothing.com)",
+  "keywords": [
+    "aisles-mens-clothing",
+    "aisles",
+    "aisles-inventory",
+    "cli",
+    "sdk",
+    "in-stock",
+    "shopping"
+  ],
+  "type": "commonjs",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "bin": {
+    "aisles-mens-clothing": "bin/aisles.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "bugs": {
+    "url": "https://github.com/aislesinventory/aislesinventory-mens-clothing/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aislesinventory/aislesinventory-mens-clothing.git"
+  }
+}
